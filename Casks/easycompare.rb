@@ -1,6 +1,6 @@
 cask "easycompare" do
-  version "1.4.0"
-  sha256 "3b232762993e73cecfc39dfdc8e03f902eeeeb9fbdd6caa6ce8f44cafc441c25"
+  version "1.5.0"
+  sha256 "0154d2f7991ba64fb9fbdb8f53ca83ceeffeed85fad0418847398bf4870ae96a"
 
   url "https://storage.googleapis.com/easycompare-media/mac/EasyCompare-#{version}.dmg"
   name "EasyCompare"
